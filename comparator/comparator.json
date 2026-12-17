@@ -1,0 +1,42 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "OrdinaryBaseChange",
+  "definition_names": [],
+  "theorem_names": [
+    "OrdinaryBaseChange.prop_2_1_normal_contains",
+    "OrdinaryBaseChange.prop_2_1_derived",
+    "OrdinaryBaseChange.prop_2_1_perfect_center",
+    "OrdinaryBaseChange.prop_2_1_sl_invariant",
+    "OrdinaryBaseChange.sec_2_2_factor_one",
+    "OrdinaryBaseChange.sec_2_2_simultaneous_orbit",
+    "OrdinaryBaseChange.sec_2_2_distinct_powers",
+    "OrdinaryBaseChange.sec_2_2_primitive_diagonal",
+    "OrdinaryBaseChange.sec_2_3_scalar_value",
+    "OrdinaryBaseChange.sec_2_3_exponent",
+    "OrdinaryBaseChange.sec_3_1_q_choice",
+    "OrdinaryBaseChange.sec_3_1_legendre_invariants",
+    "OrdinaryBaseChange.sec_3_1_trace_zero",
+    "OrdinaryBaseChange.sec_3_2_residue_set",
+    "OrdinaryBaseChange.sec_3_2_quotient_power",
+    "OrdinaryBaseChange.sec_3_3_odd_degree",
+    "OrdinaryBaseChange.prop_4_1_commutator",
+    "OrdinaryBaseChange.prop_4_1_sym_spectrum",
+    "OrdinaryBaseChange.sec_4_2_cyclic_fixed",
+    "OrdinaryBaseChange.sec_5_1_nested",
+    "OrdinaryBaseChange.sec_5_1_strings_determined",
+    "OrdinaryBaseChange.sec_5_2_gamma_shifts",
+    "OrdinaryBaseChange.sec_5_2_angular_recovery",
+    "OrdinaryBaseChange.sec_5_2_elementary_solvable",
+    "OrdinaryBaseChange.sec_6_3_positivity",
+    "OrdinaryBaseChange.sec_7_1_odd_unbounded",
+    "OrdinaryBaseChange.sec_7_2_subfield",
+    "OrdinaryBaseChange.sec_8_2_euler_factor",
+    "OrdinaryBaseChange.lemma_8_1_det"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "enable_nanoda": true
+}

@@ -1,10 +1,11 @@
 # One Odd-Degree Step Unlocks Galois Base Change in Every Rank
 
-**Author:** Dave Goel ([ORCID 0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Release:** `v201` (December 17, 2026)  
-**Zenodo Concept DOI:** [10.5281/zenodo.25318503](https://doi.org/10.5281/zenodo.25318503)
-
-This repository contains the frozen manuscript (`v201`), public LaTeX source, and Lean 4 formalization companion (`lean/` and `comparator/`) for *One Odd-Degree Step Unlocks Galois Base Change in Every Rank*.
+**Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
+**Version:** v2  
+**Permanent record:** https://mathpreprints.org/KRJWT.ZOLOQ  
+**Preprint (Zenodo, v2):** https://doi.org/10.5281/zenodo.25562890  
+**Zenodo (all versions):** https://doi.org/10.5281/zenodo.25318503  
+**Hexagon:** https://hexagonmath.org/2612.03351  
 
 ## Summary
 
@@ -12,28 +13,13 @@ For a CM number field `F` and `n >= 2`, we prove strong cuspidal base change in 
 
 ## Repository Contents
 
-| Path | Description |
-| --- | --- |
-| `paper/ordinary_galois_base_change_companions_v201.pdf` | Frozen `v201` manuscript PDF (19 pages) |
-| `paper/ordinary_galois_base_change_companions.tex` | Public LaTeX source for `v201` |
-| `lean/` | Pure-Mathlib Lean 4 (`v4.35.0`) formalization (`OrdinaryBaseChange`, `29` unconditional `PROVED` declarations across `16` `.lean` files, `0` custom axioms) |
-| `comparator/` | Sandboxed `lake comparator` challenge file (`Challenge.lean`), configuration (`comparator.json`), and verification guide (`nanoda 0.4.32`) |
-| `SHA256SUMS` | SHA-256 checksums for the manuscript, source, repository metadata, and frozen statement digest |
+- `paper/ordinary_galois_base_change_companions_v2.pdf` — Frozen `v2` manuscript PDF (19 pages).
+- `paper/ordinary_galois_base_change_companions_v2.tex` — Standalone public LaTeX source for `v2`.
+- `lean/`, `comparator/` — Pure-Mathlib Lean 4 companion and `lake comparator` challenge harness (pinned at tag [`v2`](https://github.com/david44hello/paper_ordinary-galois-base-change-companions/tree/v2/lean), Apache License 2.0).
 
-## Lean 4 Verification Scope
+## Lean 4 Verification
 
-- **Scope (`29` unconditional `PROVED` declarations, `0` conditional `PROVED GIVEN`, `0` custom axioms; Theorems A–D and Propositions 2.1, 3.1, 4.1, 5.1 kept in paper):** Key group-theoretic, combinatorial, and algebraic steps of the proofs are verified in Lean 4 (`v4.35.0`, Mathlib `v4.35.0`) and checked with `lake comparator` using `nanoda 0.4.32`, including the normal-subgroup, commutator, and invariant-subspace steps in Proposition 2.1; the simple-spectrum steps of Section 2.2; the numerical choices of Sections 2.3, 3.1, and 3.2; the odd degree of `B` in Section 3.3; the recovery of monodromy strings and weights at infinity in Sections 5.1 and 5.2; the positivity step for companions in Section 6.3; and the determinant identity in the proof of Lemma 8.1. See [`lean/README.md`](lean/README.md), [`lean/CLAIM_MAP.tsv`](lean/CLAIM_MAP.tsv), [`lean/WHAT_TO_READ.md`](lean/WHAT_TO_READ.md), and [`comparator/README.md`](comparator/README.md) for verification instructions and theorem-by-theorem mappings.
-
-## How to Verify
-
-From the repository root:
-
-```bash
-sha256sum -c lean/FROZEN_STATEMENTS_SHA256SUMS
-(cd lean && bash scripts/check.sh)
-```
-
-For the sandboxed comparator check, see [`comparator/README.md`](comparator/README.md).
+Lean 4 source: https://github.com/david44hello/paper_ordinary-galois-base-change-companions/tree/v2/lean (checked with `lake comparator` using `nanoda` 0.4.32). All 29 checked statements (29 abstract pure-Mathlib group-theoretic, combinatorial, and algebraic lemmas proved under their explicit hypotheses: normal-subgroup, commutator, and invariant-subspace lemmas for Section 2.1, simple-spectrum lemmas for Section 2.2, numerical choices for Sections 2.3, 3.1, and 3.2, the odd-degree lemma for Section 3.3, commutator and cyclic fixed-field lemmas for Section 4, monodromy-string and gamma-shift recovery for Sections 5.1 and 5.2, the positivity lemma for Section 6.3, odd unbounded degrees and subfields for Section 7, and the Euler-factor and determinant identities for Section 8) are proved unconditionally using only Lean's three standard axioms. Instantiation of the abstract group-theoretic hypotheses for the paper's specific linear groups in Section 2.1 including trivial centralizer and generation with the center, Theorems A–D, Propositions 2.1, 3.1, 4.1, and 5.1, Corollary 4.2, Lemma 8.1, and the automorphic, Galois-representation, Chebotarev, Gauss-sum, and analytic Rankin–Selberg arguments are not formalized as stated.
 
 ## License
 
